@@ -1,4 +1,5 @@
 const { app, BrowserWindow, ipcMain, shell } = require('electron')
+require('./mellowtel-integration')
 const path    = require('path')
 const fs      = require('fs')
 const os      = require('os')
